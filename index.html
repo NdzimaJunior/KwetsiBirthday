@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Happy Birthday Kwetsi!</title>
+  <style>
+    /* Styling for the button and section */
+    #birthday-wish {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    #birthday-wish h2 {
+      font-family: 'Pacifico', cursive;
+      font-size: 28px;
+      color: #ff1493;
+      margin-bottom: 15px;
+    }
+
+    #birthday-wish button {
+      font-family: 'Poppins', sans-serif;
+      font-size: 18px;
+      font-weight: bold;
+      padding: 12px 25px;
+      background: linear-gradient(90deg, #ff69b4, #ffb6c1);
+      border: none;
+      border-radius: 12px;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    #birthday-wish button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="her.html">About</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Happy Birthday Kwetsi!</h1>
+    <p>From your loving brother</p>
+  </header>
+
+  <section id="gallery">
+    <h2>Pictures of Kwetsi</h2>
+    <img src="images/WhatsApp Image 2025-10-02 at 21.21.43_b5612106.jpg" alt="Kwetsi smiling" width="300">
+    <img src="images/WhatsApp Image 2025-10-02 at 21.21.43_147375ce.jpg" alt="Kwetsi with another fake smile" width="300">
+    <img src="images/WhatsApp Image 2025-10-02 at 21.21.42_faa0a638.jpg" alt="Kwetsi looking serious" width="300">
+  </section>
+
+  <section id="message">
+    <h2>A Special Message for You</h2>
+    <p>
+      I made this website just for you because you are someone truly special. You bring light, joy, and love to everyone around you. As your brother, I want you to know how proud I am of you. I have seen your strength, your kindness, and the way you make life brighter for everyone you meet.
+    </p>
+    <p>
+      I hope this year brings you endless happiness, unforgettable memories, and moments that make you smile every day. You deserve everything wonderful the world has to offer.
+    </p>
+    <p>
+      Thank you for being an incredible sister and an unforgettable person. I love you more than words can ever say.
+    </p>
+
+    <!-- Birthday wish button section -->
+    <section id="birthday-wish">
+      <h2>Send Your Birthday Wish!</h2>
+      <button onclick="thankYou()">🎉 Click to Wish Kwetsi 🎉</button>
+    </section>
+
+    <script>
+      function thankYou() {
+        alert("Thank you for wishing Kwetsi a Happy Birthday! 🎂🎈");
+      }
+    </script>
+
+  </section>
+
+  <footer>
+    Copyright &copy; 2024 by Ndzima. All rights reserved.
+  </footer>
+
+</body>
+</html>
